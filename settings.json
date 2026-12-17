@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "explod9993.aternos.me:29576",
+    "port": 29576,
     "version": "",
     "try-creative": false
   },
